@@ -1,10 +1,9 @@
-body {
-    font-family:'Times New Roman', Times, serif;
-    font-size:15px;
-    color:#fff;
-    background-color: transparent;
-}
-
-background {
-    color: aqua;
+:root {
+    --bg-color: #0d120f;
+    --text-color: #c4d1c8;
+    --accent-color: #6fa17c;
+    --accent-hover: #b4d9b5;
+    --card-bg: #070a08;
+    --card-border: #4f785a;
+    --muted-text: #7e9485;
 }
