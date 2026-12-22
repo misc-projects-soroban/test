@@ -48,3 +48,9 @@ h3 {
     padding: 15px;
     clear:both;
 }
+
+p {
+    text-align: center;
+    font-size: 15px;
+    font-family: 'Courier New', Courier, monospace;
+}
