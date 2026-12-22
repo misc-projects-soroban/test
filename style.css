@@ -62,3 +62,9 @@ h1 {
     font-size: 15px;
     font-family: 'Courier New', Courier, monospace;
 }
+
+ul {
+    margin: 0;
+    padding 0;
+    list-style-type: none;
+}
