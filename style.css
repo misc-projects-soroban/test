@@ -66,6 +66,7 @@ h1 {
 ul {
     margin: 0;
     padding: 0;
+    gap: 15px;
     list-style-type: none;
     justify-content: center;
     display: flex;
