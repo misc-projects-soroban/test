@@ -76,3 +76,11 @@ ul {
     justify-content: center;
     display: flex;
 }
+
+.navbar ul {
+    list-style-type: none;
+    background-color: #FFFFF
+    
+    
+    
+} 
