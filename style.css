@@ -79,8 +79,6 @@ ul {
 
 .navbar ul {
     list-style-type: none;
-    background-color: #FFFFF
-    
-    
-    
-} 
+    background-color: #505050
+    overflow: hidden;
+}
