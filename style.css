@@ -92,3 +92,11 @@ ul {
     display: block;
     text-align: center;
 }
+
+.navbar a:hover {
+    background-color:#272727
+}
+
+.navbar li{
+    float: left;
+}
