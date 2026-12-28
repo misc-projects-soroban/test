@@ -84,3 +84,11 @@ ul {
     margin: 0;
     padding: 0;
 }
+
+.navbar a {
+    color:#fff;
+    padding: 0;
+    margin: 0;
+    display: block;
+    text-align: center;
+}
